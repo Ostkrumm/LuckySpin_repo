@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dygu7b8ujh6e6"]
+
+[ext_resource type="Script" uid="uid://b12n6qf13n1l1" path="res://scripts/zahlbutton.gd" id="1_1botg"]
+[ext_resource type="AudioStream" uid="uid://ctwq3w3j5ljue" path="res://assets/chips.mp3" id="2_3pd7c"]
+
+[node name="Wettfeld" type="Button" unique_id=27458356]
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("1_1botg")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=509723929]
+stream = ExtResource("2_3pd7c")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

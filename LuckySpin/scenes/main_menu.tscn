@@ -1,0 +1,196 @@
+[gd_scene format=3 uid="uid://b3ivrhkg03yq3"]
+
+[ext_resource type="Script" uid="uid://bq15nymu1guuu" path="res://scripts/main_menu.gd" id="1_8ln24"]
+[ext_resource type="Shader" uid="uid://dc5uqtbsgtd7m" path="res://shader/world.gdshader" id="1_bqqt6"]
+[ext_resource type="Texture2D" uid="uid://cobslju4cdjyw" path="res://assets/bg.svg" id="2_wu84c"]
+[ext_resource type="Script" uid="uid://bk662x2i3g1t6" path="res://shader/parrallax.gd" id="3_8ln24"]
+[ext_resource type="Theme" uid="uid://cp2dt38x7ep3q" path="res://themes/yellow_button.tres" id="4_wu84c"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rtw2f"]
+shader = ExtResource("1_bqqt6")
+shader_parameter/direction = Vector2(1, 0.5)
+shader_parameter/speed = 0.1
+shader_parameter/scale = 1.0
+shader_parameter/tint_color = Color(1, 1, 1, 1)
+shader_parameter/mouse_offset = Vector2(0, 0)
+shader_parameter/parallax_strength = 0.05
+
+[node name="MainMenu" type="Control" unique_id=190077838]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8ln24")
+
+[node name="bg" type="TextureRect" parent="." unique_id=1456785237]
+material = SubResource("ShaderMaterial_rtw2f")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_wu84c")
+stretch_mode = 1
+script = ExtResource("3_8ln24")
+smoothness = 20.0
+
+[node name="Title" type="Label" parent="." unique_id=295982314]
+layout_mode = 1
+offset_left = 34.0
+offset_top = 26.0
+offset_right = 344.0
+offset_bottom = 114.0
+theme_override_colors/font_color = Color(0.6351975, 0.485686, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.42254865, 0.30888042, 4.813075e-08, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 64
+text = "Lucky Spin"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=30468070]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 182.0
+offset_right = 255.0
+offset_bottom = 491.0
+theme_override_constants/separation = 10
+
+[node name="Play" type="Button" parent="VBoxContainer" unique_id=613067120]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme = ExtResource("4_wu84c")
+text = "PLAY
+"
+
+[node name="Tutorial" type="Button" parent="VBoxContainer" unique_id=1013797321]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme = ExtResource("4_wu84c")
+text = "TUTORIAL
+"
+
+[node name="Options" type="Button" parent="VBoxContainer" unique_id=772512037]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme = ExtResource("4_wu84c")
+text = "OPTIONS"
+
+[node name="Exit" type="Button" parent="VBoxContainer" unique_id=157128103]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme = ExtResource("4_wu84c")
+text = "EXIT
+"
+
+[node name="Tutorial" type="VBoxContainer" parent="." unique_id=747897971]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.0
+offset_top = -157.0
+offset_right = 404.0
+offset_bottom = 195.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="Tutorial" unique_id=849557121]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.63529414, 0.4862745, 0, 1)
+theme_override_colors/font_outline_color = Color(0.42352942, 0.30980393, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 32
+text = "TUTORIAL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Tutorial" unique_id=933118034]
+layout_mode = 2
+theme_override_colors/default_color = Color(0.42352942, 0.30980393, 0, 1)
+text = "Click - to interact
+Click on the numbers on the down left to adjust your luck.
+Click on  the numbers down in the middle to set the value you want to bet.
+Click on the  Buttons on the roulette table to bet.
+Then you press the Spin-button to start.
+The higher your luck the faster you get thrown out. Indicated by the bar at the top.
+
+You can also play normal roulette when your luck stays on 1."
+fit_content = true
+
+[node name="Options" type="VBoxContainer" parent="." unique_id=1919807495]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -18.0
+offset_top = -161.0
+offset_right = 348.0
+offset_bottom = 129.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Options" unique_id=486398772]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.63529414, 0.4862745, 0, 1)
+theme_override_colors/font_outline_color = Color(0.42352942, 0.30980393, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 32
+text = "OPTIONS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="fsefe" type="Label" parent="Options" unique_id=865110927]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.63529414, 0.4862745, 0, 1)
+theme_override_colors/font_outline_color = Color(0.42352942, 0.30980393, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 16
+text = "VOLUME"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="volume" type="HSlider" parent="Options" unique_id=474011746]
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+value = 0.5
+
+[node name="nightmode" type="CheckButton" parent="Options" unique_id=255201465]
+custom_minimum_size = Vector2(0, 89.955)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.63529414, 0.4862745, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.63529414, 0.4862745, 0, 1)
+theme_override_colors/font_hover_color = Color(0.63529414, 0.4862745, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.63529414, 0.4862745, 0, 1)
+theme_override_colors/font_outline_color = Color(0.42352942, 0.30980393, 0, 1)
+theme_override_constants/outline_size = 5
+text = "NIGHTMODE"
+alignment = 1
+
+[node name="LinkButton" type="LinkButton" parent="." unique_id=1775514087]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 576.0
+offset_right = 193.0
+offset_bottom = 616.0
+theme_override_colors/font_color = Color(0.42352942, 0.30980393, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.42352942, 0.30980393, 0, 1)
+theme_override_colors/font_hover_color = Color(0.63529414, 0.4862745, 0, 1)
+text = "Made by Ostkrumm"
+underline = 1
+uri = "https://ostkrumm.itch.io/"
+
+[connection signal="pressed" from="VBoxContainer/Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="VBoxContainer/Tutorial" to="." method="_on_tutorial_pressed"]
+[connection signal="pressed" from="VBoxContainer/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="VBoxContainer/Exit" to="." method="_on_exit_pressed"]
+[connection signal="value_changed" from="Options/volume" to="." method="_on_volume_value_changed"]
+[connection signal="toggled" from="Options/nightmode" to="." method="_on_nightmode_toggled"]

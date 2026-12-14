@@ -1,0 +1,23 @@
+<svg width="120" height="120" viewBox="0 0 120 120">
+
+  <rect width="120" height="120" fill="#f5ebd6" />
+
+  <rect x="8" y="8" width="44" height="44" rx="14" fill="#efe0c2" fill-opacity="0.55" />
+  <rect x="68" y="8" width="44" height="44" rx="14" fill="none" stroke="#e5d3b3" stroke-width="1.2" stroke-opacity="0.6" />
+  <rect x="8" y="68" width="44" height="44" rx="14" fill="none" stroke="#e5d3b3" stroke-width="1.2" stroke-opacity="0.6" />
+  <rect x="68" y="68" width="44" height="44" rx="14" fill="#efe0c2" fill-opacity="0.55" />
+
+
+  <path d="M30 20 C24 26 21 29 21 33 C21 36 23.5 38 26.5 38 C28 38 29 37 30 36 C31 37 32 38 33.5 38 C36.5 38 39 36 39 33 C39 29 36 26 30 20 Z M28.5 36 L31.5 36 L32.5 41 L27.5 41 Z" fill="#dec8a4" fill-opacity="0.65" />
+
+  <path d="M90 39 C90 39 81 33 81 26.5 C81 23.5 83.5 21 86.5 21 C88.5 21 89.5 22 90 23.5 C90.5 22 91.5 21 93.5 21 C96.5 21 99 23.5 99 26.5 C99 33 90 39 90 39 Z" fill="#e2c2a8" fill-opacity="0.65" />
+
+  <rect x="23" y="83" width="14" height="14" rx="4" transform="rotate(45 30 90)" fill="#e2c2a8" fill-opacity="0.65" />
+
+  <g fill="#dec8a4" fill-opacity="0.65">
+    <circle cx="90" cy="84" r="4.2" />
+    <circle cx="85" cy="91" r="4.2" />
+    <circle cx="95" cy="91" r="4.2" />
+    <path d="M88.5 91 L91.5 91 L92.5 98 L87.5 98 Z" />
+  </g>
+</svg>

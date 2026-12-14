@@ -1,0 +1,344 @@
+[gd_scene format=3 uid="uid://c2iqqd7awnqtn"]
+
+[ext_resource type="Script" uid="uid://ruqaocoh513p" path="res://scripts/roulette_table.gd" id="1_qlqou"]
+[ext_resource type="PackedScene" uid="uid://dygu7b8ujh6e6" path="res://scenes/wettfeld.tscn" id="2_bk8ry"]
+[ext_resource type="Theme" uid="uid://734muqf70vq0" path="res://themes/green_button.tres" id="3_bewo0"]
+[ext_resource type="Theme" uid="uid://d3hqgrwnb7ggu" path="res://themes/red_button.tres" id="3_qlqou"]
+[ext_resource type="Theme" uid="uid://b0rcgxae80rpq" path="res://themes/black_button.tres" id="4_qqkdf"]
+
+[node name="RouletteTable" type="Control" unique_id=1405271522]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qlqou")
+
+[node name="Table" type="HBoxContainer" parent="." unique_id=891473845]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -712.0
+offset_top = -158.0
+offset_right = -76.0
+offset_bottom = 158.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Table" unique_id=1365940381]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Table/VBoxContainer" unique_id=228389263]
+layout_mode = 2
+
+[node name="0" parent="Table/VBoxContainer/HBoxContainer2" unique_id=27458356 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_bewo0")
+
+[node name="Wettbereich" type="GridContainer" parent="Table/VBoxContainer/HBoxContainer2" unique_id=354245331]
+layout_mode = 2
+columns = 9
+
+[node name="1" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=568934361 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="2" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1235333080 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="3" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1055961297 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="4" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1091726154 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="5" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1096614971 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="6" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=685889421 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="7" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1776841411 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="8" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1867536119 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="9" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=446458847 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="10" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1454664633 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="11" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=96474368 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="12" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=938845948 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="13" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=774632691 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="14" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1093770375 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="15" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1411648010 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="16" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=792850454 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="17" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=252012662 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="18" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=215816040 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="19" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=2091733263 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="20" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=2125717419 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="21" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1665450426 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="22" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=880108918 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="23" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=296157608 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="24" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=587353008 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="25" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=152927153 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="26" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1419307787 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="27" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=2102366447 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="28" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1915970379 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="29" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=2048713364 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="30" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=598216336 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="31" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1274755106 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="32" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1008429350 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="33" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=1097052930 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="34" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=2125114889 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="35" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=790068095 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+
+[node name="36" parent="Table/VBoxContainer/HBoxContainer2/Wettbereich" unique_id=230036701 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(60, 60)
+custom_maximum_size = Vector2(60, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Table/VBoxContainer" unique_id=1778879492]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="SMALL" parent="Table/VBoxContainer/HBoxContainer" unique_id=1757739542 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(75, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_bewo0")
+wett_typ = 5
+
+[node name="EVEN" parent="Table/VBoxContainer/HBoxContainer" unique_id=1515094620 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(75, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_bewo0")
+wett_typ = 3
+
+[node name="RED" parent="Table/VBoxContainer/HBoxContainer" unique_id=665782961 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(75, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_qlqou")
+wett_typ = 1
+
+[node name="BLACK" parent="Table/VBoxContainer/HBoxContainer" unique_id=819396240 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(75, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("4_qqkdf")
+wett_typ = 2
+
+[node name="ODD" parent="Table/VBoxContainer/HBoxContainer" unique_id=1111648996 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(75, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_bewo0")
+wett_typ = 4
+
+[node name="BIG" parent="Table/VBoxContainer/HBoxContainer" unique_id=115125981 instance=ExtResource("2_bk8ry")]
+custom_minimum_size = Vector2(75, 60)
+layout_mode = 2
+focus_mode = 0
+theme = ExtResource("3_bewo0")
+wett_typ = 6

@@ -1,0 +1,49 @@
+[gd_resource type="Theme" format=3 uid="uid://cp2dt38x7ep3q"]
+
+[ext_resource type="AudioStream" uid="uid://bwa0pcahmot06" path="res://assets/hover1.mp3" id="1_pw0iu"]
+[ext_resource type="AudioStream" uid="uid://dv200xkukdiwk" path="res://assets/click.mp3" id="2_p86kn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4hu5l"]
+bg_color = Color(0.3952619, 0.28761995, 0, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.2434786, 0.18161783, 0, 1)
+border_blend = true
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lcl3e"]
+bg_color = Color(0.5680044, 0.42703974, 4.813075e-07, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.35346818, 0.2567112, 4.813075e-08, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v6o4g"]
+bg_color = Color(0.32200432, 0.2204307, 1.4439226e-07, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.24171478, 0.17092794, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[resource]
+Button/constants/outline_size = 0
+Button/sounds/hover_sound = ExtResource("1_pw0iu")
+Button/sounds/pressed_sound = ExtResource("2_p86kn")
+Button/styles/hover = SubResource("StyleBoxFlat_4hu5l")
+Button/styles/normal = SubResource("StyleBoxFlat_lcl3e")
+Button/styles/pressed = SubResource("StyleBoxFlat_v6o4g")

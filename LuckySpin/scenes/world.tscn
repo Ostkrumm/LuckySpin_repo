@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://dgbxgfiapg2op"]
+
+[ext_resource type="Script" uid="uid://boe1klprl3qd4" path="res://scenes/world.gd" id="1_i7141"]
+[ext_resource type="Shader" uid="uid://dc5uqtbsgtd7m" path="res://shader/world.gdshader" id="1_k0juu"]
+[ext_resource type="Texture2D" uid="uid://cobslju4cdjyw" path="res://assets/bg.svg" id="2_qfnet"]
+[ext_resource type="Script" uid="uid://bk662x2i3g1t6" path="res://shader/parrallax.gd" id="3_71j4m"]
+[ext_resource type="PackedScene" uid="uid://cokvo6at27ofm" path="res://scenes/kessel.tscn" id="4_71j4m"]
+[ext_resource type="PackedScene" uid="uid://b26ewgxqwhcwh" path="res://scenes/ui.tscn" id="5_71j4m"]
+[ext_resource type="PackedScene" uid="uid://c2iqqd7awnqtn" path="res://scenes/roulette_table.tscn" id="6_qfnet"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_i6a2a"]
+shader = ExtResource("1_k0juu")
+shader_parameter/direction = Vector2(1, 0.5)
+shader_parameter/speed = 0.1
+shader_parameter/scale = 1.0
+shader_parameter/tint_color = Color(1, 1, 1, 1)
+shader_parameter/mouse_offset = Vector2(0, 0)
+shader_parameter/parallax_strength = 0.05
+
+[sub_resource type="Gradient" id="Gradient_i7141"]
+offsets = PackedFloat32Array(0.0058139535, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_4mrxx"]
+gradient = SubResource("Gradient_i7141")
+width = 12
+height = 6
+
+[sub_resource type="Gradient" id="Gradient_4mrxx"]
+offsets = PackedFloat32Array(0, 0.36309522, 0.61904764, 0.83928573)
+colors = PackedColorArray(1, 0, 0, 1, 0, 0, 1, 1, 0, 1, 0, 1, 1, 1, 0, 1)
+
+[node name="World" type="Control" unique_id=1914300477]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i7141")
+
+[node name="bg" type="TextureRect" parent="." unique_id=1054684784]
+material = SubResource("ShaderMaterial_i6a2a")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_qfnet")
+stretch_mode = 1
+script = ExtResource("3_71j4m")
+smoothness = 20.0
+
+[node name="Kessel" parent="." unique_id=1061986520 instance=ExtResource("4_71j4m")]
+layout_mode = 1
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 130.0
+offset_top = 165.0
+offset_right = 130.0
+offset_bottom = 165.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="RouletteTable" parent="." unique_id=1405271522 instance=ExtResource("6_qfnet")]
+layout_mode = 1
+
+[node name="UI" parent="." unique_id=1710214353 instance=ExtResource("5_71j4m")]
+
+[node name="Label" parent="UI" index="2" unique_id=1424781418]
+offset_left = -136.0
+offset_top = 92.0
+offset_right = 61.0
+offset_bottom = 137.0
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1662981513]
+position = Vector2(576, 0)
+emitting = false
+amount = 200
+texture = SubResource("GradientTexture2D_4mrxx")
+lifetime = 4.0
+one_shot = true
+explosiveness = 0.7
+emission_shape = 3
+emission_rect_extents = Vector2(576, 1)
+direction = Vector2(0, 1)
+spread = 25.0
+gravity = Vector2(0, 250)
+initial_velocity_min = 50.0
+initial_velocity_max = 150.0
+angular_velocity_min = -360.0
+angular_velocity_max = 360.0
+damping_min = 40.0
+damping_max = 80.0
+scale_amount_min = 0.5
+scale_amount_max = 1.2
+color_initial_ramp = SubResource("Gradient_4mrxx")
+
+[connection signal="pressed" from="UI/SpinButton" to="Kessel" method="_on_spin_button_pressed"]
+[connection signal="pressed" from="UI/SpinButton" to="RouletteTable" method="_on_spin_button_pressed"]
+
+[editable path="UI"]

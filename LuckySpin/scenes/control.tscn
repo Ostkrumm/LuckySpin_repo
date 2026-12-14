@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://bt8sn7afau70w"]
+
+[ext_resource type="Texture2D" uid="uid://cobslju4cdjyw" path="res://assets/bg.svg" id="1_brbbq"]
+[ext_resource type="Script" uid="uid://bk662x2i3g1t6" path="res://shader/parrallax.gd" id="2_8n18e"]
+[ext_resource type="PackedScene" uid="uid://cokvo6at27ofm" path="res://scenes/kessel.tscn" id="3_tjwpk"]
+
+[sub_resource type="Shader" id="Shader_8ln24"]
+code = "shader_type canvas_item;
+
+uniform vec2 direction = vec2(1.0, 0.5);
+uniform float speed = 0.05;
+uniform float scale = 1.0;
+uniform vec4 tint_color : source_color = vec4(0.7, 0.7, 0.7, 1.0);
+
+// Neue Parameter für den Maus-Parallax
+uniform vec2 mouse_offset = vec2(0.0, 0.0);
+uniform float parallax_strength = 0.05; // Klein halten (0.02 - 0.08) für einen dezenten Effekt
+
+void fragment() {
+	vec2 auto_move = direction * TIME * speed;
+	vec2 parallax = mouse_offset * parallax_strength;
+	
+	// Kombiniert automatisches Scrollen und Maus-Verschiebung
+	vec2 uv = fract((UV * scale) + auto_move + parallax);
+	
+	COLOR = texture(TEXTURE, uv) * tint_color;
+}
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_lpubu"]
+shader = SubResource("Shader_8ln24")
+shader_parameter/direction = Vector2(1, 0.5)
+shader_parameter/speed = 0.1
+shader_parameter/scale = 1.0
+shader_parameter/tint_color = Color(1, 1, 1, 1)
+shader_parameter/mouse_offset = Vector2(0, 0)
+shader_parameter/parallax_strength = 0.05
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i7141"]
+bg_color = Color(1, 1, 1, 1)
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[node name="Control" type="Control" unique_id=995850272]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="bg" type="TextureRect" parent="." unique_id=1107277966]
+material = SubResource("ShaderMaterial_lpubu")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_brbbq")
+stretch_mode = 1
+script = ExtResource("2_8n18e")
+smoothness = 20.0
+
+[node name="Kessel" parent="." unique_id=1061986520 instance=ExtResource("3_tjwpk")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+
+[node name="Title" type="Label" parent="." unique_id=763912425]
+layout_mode = 0
+offset_left = 744.00006
+offset_top = 383.0
+offset_right = 878.00006
+offset_bottom = 471.0
+rotation = 0.28337786
+theme_override_colors/font_color = Color(0.9442327, 0.72851956, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.6023882, 0.44615597, 7.70092e-07, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 64
+text = "Spin"
+
+[node name="Title2" type="Label" parent="." unique_id=1599911972]
+layout_mode = 0
+offset_left = 538.0
+offset_top = 379.0
+offset_right = 722.0
+offset_bottom = 467.0
+rotation = -0.38397244
+theme_override_colors/font_color = Color(0.90869415, 0.700125, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0.6560862, 0.4870922, 5.7756904e-07, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 64
+text = "Lucky"
+
+[node name="Panel" type="Panel" parent="." unique_id=1607370211]
+layout_mode = 0
+offset_left = 631.0
+offset_top = 499.0
+offset_right = 651.0
+offset_bottom = 519.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_i7141")
